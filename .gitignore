@@ -3,6 +3,7 @@ build/
 .gradle/
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
+!releases/*.jar
 
 # IDE
 .idea/
@@ -20,3 +21,5 @@ Thumbs.db
 # Fabric
 run/
 logs/
+remappedSrc/
+loom-cache/

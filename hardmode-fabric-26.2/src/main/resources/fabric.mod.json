@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "hardmode",
+  "version": "${version}",
+  "name": "Hardmode Mod",
+  "description": "After killing the Ender Dragon, all mobs become stronger. Terraria-style hardmode for Minecraft!",
+  "authors": ["Kaster"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/hardmode/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.hardmode.HardmodeMod"]
+  },
+  "mixins": ["hardmode.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "26.2",
+    "java": ">=25"
+  }
+}

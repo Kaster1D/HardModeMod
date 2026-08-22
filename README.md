@@ -1,6 +1,6 @@
 # Hardmode Mod
 
-Terraria-style Hardmode for Minecraft. After killing the Ender Dragon, the game becomes significantly harder.
+A hardcore difficulty mod for Minecraft. After killing the Ender Dragon, the game becomes significantly harder permanently.
 
 ## Features
 
@@ -40,8 +40,8 @@ Hardmode activates when the Ender Dragon is killed. All players receive a notifi
 ## Building from Source
 
 ```bash
-git clone https://github.com/Kaster/hardmode-mod.git
-cd hardmode-mod
+git clone https://github.com/Kaster1D/HardModeMod.git
+cd HardModeMod
 gradle build
 ```
 

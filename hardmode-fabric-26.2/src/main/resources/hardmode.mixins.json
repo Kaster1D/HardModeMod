@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.hardmode.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DragonKillMixin",
+    "LootDropMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
